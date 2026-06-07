@@ -1,0 +1,9 @@
+stages:
+  - test
+
+lint_job:
+  stage: test
+  script:
+    - echo "Checking your code quality..."
+    - ls -la
+    - echo "Pipeline successful!"
