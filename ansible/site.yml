@@ -1,0 +1,17 @@
+---
+- name: Base System Configuration
+  hosts: all
+  become: yes
+  tasks:
+    - name: Update apt cache
+      apt:
+        update_cache: yes
+
+    - name: Install essential packages
+      apt:
+        name:
+          - vim
+          - git
+          - curl
+          - htop
+        state: present
